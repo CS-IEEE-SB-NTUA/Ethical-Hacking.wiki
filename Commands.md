@@ -27,12 +27,12 @@ kali
 Show  directory content.
 Lets say we are in a directory like this:  
 .  
-&emsp;&emsp;        file2  
-&emsp;&emsp;        file2  
-&emsp;&emsp;        file3  
-&emsp;&emsp;        folder  
-&emsp;&emsp;&emsp;&emsp;                file3  
-&emsp;&emsp;&emsp;&emsp;                file4
+        file2  
+        file2  
+        file3  
+        folder  
+&emsp;&emsp;                file3  
+&emsp;&emsp;                file4
 
 ```
 > ls
