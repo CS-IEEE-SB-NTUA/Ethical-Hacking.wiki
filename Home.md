@@ -1,6 +1,6 @@
 # Welcome to Ethical Hacking Wiki!
 
 # Guides
-- Kali installation
-
+- (Kali installation)[https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Kali-Linux-Installation]
+- (Linux and Python Introduction)[]
 # Other
