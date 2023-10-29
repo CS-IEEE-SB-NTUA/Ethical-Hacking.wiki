@@ -25,14 +25,14 @@ kali
 
 ## ls
 Show  directory content.
-Lets say we are in a directory like this
-. 
-&emsp;&emsp;        file2
-&emsp;&emsp;        file2
-&emsp;&emsp;        file3
-&emsp;&emsp;        folder
-&emsp;&emsp;&emsp;&emsp;                file3
-&emsp;&emsp;                file4
+Lets say we are in a directory like this:  
+.  
+&emsp;&emsp;        file2  
+&emsp;&emsp;        file2  
+&emsp;&emsp;        file3  
+&emsp;&emsp;        folder  
+&emsp;&emsp;&emsp;&emsp;                file3  
+&emsp;&emsp;&emsp;&emsp;                file4
 
 ```
 > ls
