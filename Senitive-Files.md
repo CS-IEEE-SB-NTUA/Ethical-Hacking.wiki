@@ -1,6 +1,6 @@
 
-
-**/etc/passwd**: Contrary to what the name implies, this file (if well configured) does not contain the passwords of the users of the linux system. It actually contains the usernames, along with User/Group ids, home directories, the default shells for these accounts and more. In rare occasions (less rare in CTFs but rare indeed), the password for a user (if any) might be contained in plaintext, but that is a severe security issue, as this file is readable by all users of the system. A well configured passwd file should have an x in place of the user's password. The actual hash of the password is stored in the /etc/shadow file. Note that a normal user is only [permitted](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) to read the file.  
+#/etc/passwd
+Contrary to what the name implies, this file (if well configured) does not contain the passwords of the users of the linux system. It actually contains the usernames, along with User/Group ids, home directories, the default shells for these accounts and more. In rare occasions (less rare in CTFs but rare indeed), the password for a user (if any) might be contained in plaintext, but that is a severe security issue, as this file is readable by all users of the system. A well configured passwd file should have an x in place of the user's password. The actual hash of the password is stored in the /etc/shadow file. Note that a normal user is only [permitted](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) to read the file.  
 Example passwd file:
 ```
 root:x:0:0:root:/root:/usr/bin/zsh
@@ -16,7 +16,8 @@ news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
 kali:x:1000:1000:,,,:/home/kali:/usr/bin/zsh
 ```
 
-**/etc/shadow**: It is a text file that stores the hashed password for every user, as well as some additional info such as when the password was last changed, when it expires and some other password-aging related info. It is normally accessible only to the root user.  
+#/etc/shadow
+It is a text file that stores the hashed password for every user, as well as some additional info such as when the password was last changed, when it expires and some other password-aging related info. It is normally accessible only to the root user.  
 Every entry starts with the username, then the hashed password in the form `$id$salt$hashed` where `$id` denotes the type of hash function used and finally the additional info, all separated with `:`.  
 Example shadow file:
 ```
@@ -32,7 +33,8 @@ mail:*:19590:0:99999:7:::
 kali:$y$j9T$thVUCcCzQozwQh.2JyVRs.$T0FS1BRAcGSTCGldig/Ji2CbWc3bLVV8Ym1wEPDcIw1:19590:0:99999:7:::
 ```
 
-**/etc/sudoers**: As you already know, to run a command as super user you normally have to use the command sudo first. What then happens is that linux checks a special file,  namely the sudoers file. This file is responsible of telling the system if a user can be granted sudo rights, on what host and commands and if a password is required. A typical sudoers file is the following:  
+#/etc/sudoers
+As you already know, to run a command as super user you normally have to use the command sudo first. What then happens is that linux checks a special file,  namely the sudoers file. This file is responsible of telling the system if a user can be granted sudo rights, on what host and commands and if a password is required. A typical sudoers file is the following:  
 ```
 # /etc/sudoers
 #
@@ -66,7 +68,8 @@ Here, you should note the line ```root    ALL=(ALL) ALL```. The first "ALL" deno
 
 Where things can become interesting is the mode NOPASSWD. For example the line ```john    ALL=(root) NOPASSWD: ALL``` means that **user john may run all commands as root (on every host)**. Now, if john is not a system admin, this line removes every restriction from john and grants him root privileges, which is gravely dangerous. That is why sudoers file can not be edited by a normal user.
 
-**/etc/hosts**: It is a text file that maps hostnames to IP addresses. It contains three columns, 1st is the the IPs, 2nd the hostnames and 3rd has alternative aliases for the hostnames(optional).  
+#/etc/hosts
+It is a text file that maps hostnames to IP addresses. It contains three columns, 1st is the the IPs, 2nd the hostnames and 3rd has alternative aliases for the hostnames(optional).  
 These addresses can override DNS ip-hostname mappings and can also be used when a DNS can't be reached or doesn't respond for particular queries, allowing you to reach previously unreachable domains.  
 A hacker can also manipulate your /etc/hosts file to redirect you to malicious systems.  
 Example hosts file:
@@ -78,7 +81,8 @@ ff02::1         ip6-allnodes
 ff02::2         ip6-allrouters
 ```
 
-**/etc/crontab**: A cron job is a command that the cron daemon runs at regularly scheduled intervals. It is also known as a cron schedule since it includes specific instructions about the commands that should be executed and when. This file contains all the cron jobs that should be executed in specified intervals. An example of a crontab file is the following
+#/etc/crontab
+A cron job is a command that the cron daemon runs at regularly scheduled intervals. It is also known as a cron schedule since it includes specific instructions about the commands that should be executed and when. This file contains all the cron jobs that should be executed in specified intervals. An example of a crontab file is the following
 
 ```
 # /etc/crontab: system-wide crontab
