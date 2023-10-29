@@ -1,5 +1,5 @@
 
-#/etc/passwd
+#etc/passwd
 
 Contrary to what the name implies, this file (if well configured) does not contain the passwords of the users of the linux system. It actually contains the usernames, along with User/Group ids, home directories, the default shells for these accounts and more. In rare occasions (less rare in CTFs but rare indeed), the password for a user (if any) might be contained in plaintext, but that is a severe security issue, as this file is readable by all users of the system. A well configured passwd file should have an x in place of the user's password. The actual hash of the password is stored in the /etc/shadow file. Note that a normal user is only [permitted](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) to read the file.  
 Example passwd file:
