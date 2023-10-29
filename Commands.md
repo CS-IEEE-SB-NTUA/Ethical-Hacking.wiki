@@ -1,3 +1,5 @@
+# Below, we list several of the most commonly used linux commands. Please note that each command can use multiple options (flags) to perform specialized operation. To view all the options a command can have as well as its documentation use [man]("https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands#man") or for a shortened version, use the flag "--help" after the command.
+
 ## echo
 prints given text to the terminal 
 ```
