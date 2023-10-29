@@ -1,5 +1,6 @@
 
 #/etc/passwd
+
 Contrary to what the name implies, this file (if well configured) does not contain the passwords of the users of the linux system. It actually contains the usernames, along with User/Group ids, home directories, the default shells for these accounts and more. In rare occasions (less rare in CTFs but rare indeed), the password for a user (if any) might be contained in plaintext, but that is a severe security issue, as this file is readable by all users of the system. A well configured passwd file should have an x in place of the user's password. The actual hash of the password is stored in the /etc/shadow file. Note that a normal user is only [permitted](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) to read the file.  
 Example passwd file:
 ```
@@ -17,6 +18,7 @@ kali:x:1000:1000:,,,:/home/kali:/usr/bin/zsh
 ```
 
 #/etc/shadow
+
 It is a text file that stores the hashed password for every user, as well as some additional info such as when the password was last changed, when it expires and some other password-aging related info. It is normally accessible only to the root user.  
 Every entry starts with the username, then the hashed password in the form `$id$salt$hashed` where `$id` denotes the type of hash function used and finally the additional info, all separated with `:`.  
 Example shadow file:
@@ -34,6 +36,7 @@ kali:$y$j9T$thVUCcCzQozwQh.2JyVRs.$T0FS1BRAcGSTCGldig/Ji2CbWc3bLVV8Ym1wEPDcIw1:1
 ```
 
 #/etc/sudoers
+
 As you already know, to run a command as super user you normally have to use the command sudo first. What then happens is that linux checks a special file,  namely the sudoers file. This file is responsible of telling the system if a user can be granted sudo rights, on what host and commands and if a password is required. A typical sudoers file is the following:  
 ```
 # /etc/sudoers
@@ -82,6 +85,7 @@ ff02::2         ip6-allrouters
 ```
 
 #/etc/crontab
+
 A cron job is a command that the cron daemon runs at regularly scheduled intervals. It is also known as a cron schedule since it includes specific instructions about the commands that should be executed and when. This file contains all the cron jobs that should be executed in specified intervals. An example of a crontab file is the following
 
 ```
