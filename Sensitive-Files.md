@@ -116,5 +116,5 @@ So if, for example the file contained a line like the following:
 
 The script "scheduled_script.sh" would be executed by the root user every 15 minutes of an hour. Now, the sensitivity here lies on the privileges a custom script is run with as well as the permissions of the script.
 
-For example, if a normal user was able to edit the script "scheduled_script".sh, they could have been able to add malicious content, e.g. "[chmod](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands#chmod) 777 [/etc/passwd](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Sensitive-Files#/etc/passwd)". Then, that script would be executed as root every 15 minitues, which could allow for example the malicious user to change permissions of passwd file and be able to create a privilleged account. 
+For example, if a normal user was able to edit the script "scheduled_script".sh, they could have been able to add malicious content, e.g. "[chmod](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands#chmod) 777 [/etc/passwd](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Sensitive-Files#etcpasswd)". Then, that script would be executed as root every 15 minitues, which could allow for example the malicious user to change permissions of passwd file and be able to create a privilleged account. 
  
