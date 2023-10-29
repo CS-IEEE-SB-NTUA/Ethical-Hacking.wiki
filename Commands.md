@@ -1,7 +1,7 @@
 Below, we list several of the most commonly used linux commands. Please note that each command can take multiple options (flags) to perform specialized operations. To view all the options a command can have as well as its documentation use [man]("https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands#man") or for a shortened version, use the flag "--help" after the command.
 
 ## echo
-prints given text to the terminal 
+Prints given text to the terminal. 
 ```
 > echo Hello World
 Hello World
@@ -9,14 +9,14 @@ Hello World
 
 ## pwd 
 Print Working Directory. Shows the directory we are in.
-If we are for example in a  directory "folder1 " inside the home foder:
+If we are for example in a  directory "folder1 " inside the home folder:
 ```
 > pwd
 /home/kali/folder1
 ```
 
 ## whoami
-shows our user's name
+Shows our user's name.
 
 ```
 > whoami
@@ -24,15 +24,15 @@ kali
 ```
 
 ## ls
-show  directory content
+Show  directory content.
 Lets say we are in a directory like this
 . 
-        file2
-        file2
-        file3
-        folder
-                file3
-                file4
+&emsp;&emsp;        file2
+&emsp;&emsp;        file2
+&emsp;&emsp;        file3
+&emsp;&emsp;        folder
+&emsp;&emsp;&emsp;&emsp;                file3
+&emsp;&emsp;                file4
 
 ```
 > ls
@@ -43,7 +43,7 @@ file3 file4
 
 ```
 ## cd
-moves us to a directory
+Moves us to a directory.
 ```
 > ls
 file1 file2 file3 folder
@@ -56,7 +56,7 @@ file3 file4
 ```
 
 ## touch
-creates a new file
+Creates a new file.
 ```
 > ls
 file1 file2 file3 folder
@@ -69,7 +69,7 @@ file1 file2 file3 folder new
 ```
 
 ## mkdir
-creates new directory
+Creates new directory.
 ```
 > ls
 file1 file2 file3 folder
@@ -82,7 +82,7 @@ file1 file2 file3 folder newdir
 ```
 
 ## cp 
-copies file to destination. (can also rename the copy)
+Copies file to destination(can also rename the copy).
 ```
 > ls
 file1 file2 file3 folder
@@ -107,7 +107,7 @@ file1 file2 file3 folder file6
 
 ```
 ## mv
-moves file to new destination (also used to rename)
+Moves file to new destination (also used to rename).
 
 ```
 > ls
@@ -134,7 +134,7 @@ file6 file2 file3 folder
 ```
 
 ## rm
-remove (delete) or directory
+Remove (delete) or directory.
 ```
 > ls
 file1 file2 file3 folder
@@ -158,9 +158,9 @@ file1 file2 file3
 ```
 
 ## chmod
-change [permissions](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) of file
-you can use `-` to remove a permission or `+` to add a permission
-for examlpe to add executable permission:
+Change [permissions](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) of file
+you can use `-` to remove a permission or `+` to add a permission.
+For examlpe to add executable permission:
 ```
 > ls
 file1 file2 file3 folder profram
@@ -173,7 +173,7 @@ zsh: permission denied: ./program
 ```
 
 ## cat
-shows inside of file
+Shows what's inside the file.
 ```
 > ls
 file
@@ -191,7 +191,7 @@ quia. Quo neque error repudiandae fuga? Ipsa laudantium molestias eos
 
 
 ## nano
-simple text editor for the terminal
+Simple text editor for the terminal.
 ```
 > ls 
 file
@@ -200,7 +200,7 @@ file
 ```
 
 ## diff
-show difference of 2 files
+Show difference of 2 files.
 ```
 > ls
 file1 file2
@@ -224,7 +224,7 @@ diff-2
 
 
 ## man
-shows the "manual" of a command. Most commands also accept the switch `--help` or `-h` (see [switches](switches)), although for many `man` is more complete 
+Shows the "manual" of a command. Most commands also accept the switch `--help` or `-h` (see [switches](switches)), although for many `man` is more complete. 
 ```
 > man ls
   
@@ -254,7 +254,7 @@ DESCRIPTION
 ```
 
 ## apt
-The package manager downloads packages
+The package manager downloads packages.
 ```
 > sudo apt install program
 # =====----- 50% #
@@ -262,7 +262,7 @@ program installed successfully
 ```
 
 ## find
-search a directory for files (exc by name)
+Search a directory for files (exc by name)
 ```
 > ls 
 file1 file2 folder
@@ -274,7 +274,7 @@ file3 file4 file_i_look_for
 ```
 
 ## grep
-searches a file for a word/patern
+Searches a file for a word/patern.
 ```
 >ls
 file
