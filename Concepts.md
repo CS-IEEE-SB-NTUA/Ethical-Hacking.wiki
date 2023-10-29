@@ -2,7 +2,7 @@
 In Linux systems, the terminal (used as a placeholder for the terms "terminal" "console" and "shell". For the difference and proper use click [here](https://www.linuxbabe.com/command-line/linux-terminal)) is a way to communicate with your computer using commands. It has some build in commands and also packages bundled in your os for many uses. you can also install new packages or write your own programms.
 To run a command you type the name of the command and hit enter. then you see the result on the terminal. To run a command not installed in your system [PATH](http://www.linfo.org/path_env_var.html)  you have to run it using the full path of the app (see [directories](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#directories) below).
 	
-## directories
+## Directories
 Directories = Folders.
 there are also basic directories
 . -> the current directory
@@ -23,14 +23,14 @@ Then :
 
 So when we run something using ./command what we actually do is type the path of the file, and if it can be executed as a program it will run. See more about it in [permissions](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions) below. To run commands from every directory we have to add them in our[ PATH](http://www.linfo.org/path_env_var.html)
 
-## permissions
+## Permissions
 there are 3 permissions:
 r -> read (allows you to read the content of a file)
 w -> write (allows you to change content of a file)
 x -> execute (allows you to run the file as a program)
 we can change permissions of a file using chmods
 
-## terminal operators
+## Terminal operators
 Operators are used to redirect text (outputs from one command to another)
 ``|`` -> use output as input for another command 
 ``>>`` -> append output to file
@@ -65,11 +65,11 @@ Operators are also used to run many commands in one line
 `&&` -> run second if first succeeds
 `||` -> run second if first fails
 
-## hidden files
+## Hidden files
 All files that start with . are hidden files
 
 
-## switches
+## Switches
 Are used as options for commands.
 **Usually** start with a - if they are one letter and -- if they are words
 For example
