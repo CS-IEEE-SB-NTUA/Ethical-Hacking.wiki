@@ -290,6 +290,11 @@ milk
 milkshake
 ```
 
+## ssh
+Starts ssh client to establish secure connections(SSH stands for Secure Shell). Essentially allows you to remotely connect, interact and execute commands on a remote machine. Syntax: `ssh user@host` 
+```
+> ssh root@192.169.1.55
+```
 
 ## bonus comands: xdg-open and alias
 ### xdg-open
