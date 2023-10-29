@@ -1,7 +1,6 @@
 # Index
 
 ## [Concepts](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts)
-[Workshop Slides](https://docs.google.com/presentation/d/12F30KNnoFUrfppavBFR3SGQkljWqJn3NDC9T1O55Y3s/edit?usp=sharing)
 - [terminal](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#terminal)
 - [directories](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#directories)
 - [permissions](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions)
