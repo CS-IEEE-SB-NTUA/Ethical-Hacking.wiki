@@ -17,7 +17,7 @@ news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
 kali:x:1000:1000:,,,:/home/kali:/usr/bin/zsh
 ```
 
-#/etc/shadow
+# /etc/shadow
 
 It is a text file that stores the hashed password for every user, as well as some additional info such as when the password was last changed, when it expires and some other password-aging related info. It is normally accessible only to the root user.  
 Every entry starts with the username, then the hashed password in the form `$id$salt$hashed` where `$id` denotes the type of hash function used and finally the additional info, all separated with `:`.  
