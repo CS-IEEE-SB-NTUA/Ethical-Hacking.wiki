@@ -12,18 +12,19 @@
 
 
 # ΕΓΚΑΤΑΣΤΑΣΗ ΣΕ VIRTUAL MACHINE με pre-built vm
-- Κατεβάζουμε και εγκαθιστούμε Virtual Machine Hypervisor (πχ [VirtualBox], [VMWare])
+- Κατεβάζουμε και εγκαθιστούμε Virtual Machine Hypervisor (πχ [VirtualBox](https://www.virtualbox.org/), [VMWare](https://www.vmware.com/))
 - [Κατεβάζουμε το κατάλληλο pre-built VM](https://www.kali.org/get-kali/#kali-virtual-machines), με βαση τον Hypervisor μας (απλό όχι [weekly](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Kali-Linux-Installation/_edit#%CF%80%CE%BF%CE%B9%CE%BF-%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9-%CF%84%CE%BF-%CE%BA%CE%B1%CF%84%CE%AC%CE%BB%CE%BB%CE%B7%CE%BB%CE%BF-iso) ).
+- Κάνουμε extract το 7z αρχείο που κατεβάσαμε *(για Linux `7z x kali-linux[year].[version]-virtualbox-amd64.7z`).*
 
 ### Για VirtualBox
 - Πατάμε Add
-- Επιλέγουμε το αρχείο `.vbox` που κατεβάσαμε.
+- Επιλέγουμε το αρχείο `kali-linux[year].[version]-virtualbox-amd64.vbox` που κάναμε extract.
 -  Πατάμε Start και συνδεόμαστε με :
 	- username `kali`
 	- password `kali`
 
 # ΕΓΚΑΤΑΣΤΑΣΗ ΣΕ VIRTUAL MACHINE μεσω ISO
-- Κατεβάζουμε και εγκαθιστούμε Virtual Machine Hypervisor (πχ [VirtualBox], [VMWare])
+- Κατεβάζουμε και εγκαθιστούμε Virtual Machine Hypervisor (πχ [VirtualBox](https://www.virtualbox.org/), [VMWare](https://www.vmware.com/))
 - [Κατεβάζουμε το κατάλληλο ISO] (βλ. [Ερωτήσεις](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Kali-Linux-Installation/_edit#%CE%B5%CF%81%CF%89%CF%84%CE%B7%CF%83%CE%B5%CE%B9%CF%83))
 
 ### Για VirtualBox
