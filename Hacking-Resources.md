@@ -56,6 +56,7 @@
 **Resources:**
 
 [Cryptohack](https://cryptohack.org/)
+
 [Krypton](https://overthewire.org/wargames/krypton/)
 
 ## Rev
@@ -92,9 +93,9 @@
 
 (Books):
 
-(Book) [Secrets Of Reverse Engineering](https://repo.zenk-security.com/Reversing%20.%20cracking/Reversing%20-%20Secrets%20Of%20Reverse%20Engineering%20(2005).pdf)
+[Secrets Of Reverse Engineering](https://repo.zenk-security.com/Reversing%20.%20cracking/Reversing%20-%20Secrets%20Of%20Reverse%20Engineering%20(2005).pdf)
 
-(Book) [Windows Internals Part 1](https://repo.zenk-security.com/Linux%20et%20systemes%20d.exploitations/Windows%20Internals%20Part%201_6th%20Edition.pdf)
+[Windows Internals Part 1](https://repo.zenk-security.com/Linux%20et%20systemes%20d.exploitations/Windows%20Internals%20Part%201_6th%20Edition.pdf)
 
     
 ## Forensics
@@ -177,7 +178,7 @@ https://bit.ly/ctf-guide-fore
 
 (Books):
 
-(Book) [Hacking: The Art Of Exploitation](https://repo.zenk-security.com/Magazine%20E-book/Hacking-%20The%20Art%20of%20Exploitation%20(2nd%20ed.%202008)%20-%20Erickson.pdf)
+[Hacking: The Art Of Exploitation](https://repo.zenk-security.com/Magazine%20E-book/Hacking-%20The%20Art%20of%20Exploitation%20(2nd%20ed.%202008)%20-%20Erickson.pdf)
 
 Επίσης καλό είναι να κοιτάξετε και τα tutorials για x86 Assembly που βρίσκονται στην κατηγορία rev.
 
