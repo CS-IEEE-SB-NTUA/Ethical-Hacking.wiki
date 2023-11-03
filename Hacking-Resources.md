@@ -223,3 +223,15 @@ https://bit.ly/ctf-guide-fore
 (Learn Solidity) [CryptoZombies](https://cryptozombies.io/)
 
 (Hacking) [Ethernaut](https://ethernaut.openzeppelin.com/)
+
+## Machine Learning / AI
+
+Το ML hacking αφορά την εκμετάλλευση ML models ώστε είτε να leakάρουν ευαίσθητες πληροφορίες για το μοντέλο(πχ prompt injection σε AI) είτε η επιλογή τέτοιων inputs ώστε το outcome του μοντέλου θα είναι το επιθυμητό για των attacker. Εδώ θα εντάσσαμε και το prompt injection σε LLMs όπως το chatGPT (ουσιαστικά δίνεις ένα κειμενάκι φτιαγμένο ώστε το LLM να leakάρει κάποια σημαντική πληροφορία).
+
+**Resources**
+
+(Learn ML) [Kaggle](https://www.kaggle.com/)
+
+(Adversarial Machine Learning) [HackThisAI](https://github.com/JosephTLucas/HackThisAI)
+
+(Prompt Injection) [Gandalf](https://gandalf.lakera.ai/)
