@@ -191,6 +191,6 @@ https://bit.ly/ctf-guide-fore
 
 **Resources**
 
-(Learn Solidity)[CryptoZombies](https://cryptozombies.io/)
+(Learn Solidity) [CryptoZombies](https://cryptozombies.io/)
 
-(Hacking)[Ethernaut](https://ethernaut.openzeppelin.com/)
+(Hacking) [Ethernaut](https://ethernaut.openzeppelin.com/)
