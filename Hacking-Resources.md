@@ -72,16 +72,28 @@
 
 **Resources:**
 
+(Learn Assembly / Reverse Engineering):
+
 [Learn x86 Assembly](https://www.youtube.co/watch?v=rxsBghsrvpI&list=PLKK11Ligqitg9MOX3-0tFT1Rmh3uJp7kA)
+
 [Another x86/Arm Course](https://0xinfection.github.io/reversing/)
+
 [Reverse Engineering 101](https://malwareunicorn.org/workshops/re101.html#0)
+
 [Reverse Engineering 102](https://malwareunicorn.org/workshops/re102.html#0)
+
 [OpenSecurityTraining2](https://p.ost2.fyi/)
 
+(Challenges):
+
 [Begin.re](https://www.begin.re/)
+
 [Crackmes.one](https://crackmes.one/)
 
+(Books):
+
 (Book) [Secrets Of Reverse Engineering](https://repo.zenk-security.com/Reversing%20.%20cracking/Reversing%20-%20Secrets%20Of%20Reverse%20Engineering%20(2005).pdf)
+
 (Book) [Windows Internals Part 1](https://repo.zenk-security.com/Linux%20et%20systemes%20d.exploitations/Windows%20Internals%20Part%201_6th%20Edition.pdf)
 
     
@@ -121,9 +133,13 @@ https://github.com/stuxnet999/MemLabs
 ENISA: https://bit.ly/enisa-resources
 
 https://bit.ly/trail-of-bits-fore
+
 https://bit.ly/ctf-guide-fore 
+
 [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/)
+
 [Blueteamlabs](https://blueteamlabs.online/)
+
 [LetsDefend](https://letsdefend.io/)
 
 (Book) [The Art Of Memory Forensics](https://repo.zenk-security.com/Forensic/The%20Art%20of%20Memory%20Forensics%20-%20Detecting%20Malware%20and%20Threats%20in%20Windows,%20Linux,%20and%20Mac%20Memory%20(2014).pdf)
@@ -145,11 +161,21 @@ https://bit.ly/ctf-guide-fore
 
 **Resources:**
 
+(Learn Pwn):
+
 [Live overflow binary exploitation series](https://www.youtube.com/playlist?list=PLhixgUqwRTjxglIswKp9mpkfPNfHkzyeN)
-[pwnable.xyz](https://pwnable.xyz/)
-[ROP Emporium](https://ropemporium.com/)
+
 [OpenSecurityTraining2](https://p.ost2.fyi/)
+
 [Exploit Development Class](https://samsclass.info/127/127_S20.shtml)
+
+(Challenges):
+
+[pwnable.xyz](https://pwnable.xyz/)
+
+[ROP Emporium](https://ropemporium.com/)
+
+(Books):
 
 (Book) [Hacking: The Art Of Exploitation](https://repo.zenk-security.com/Magazine%20E-book/Hacking-%20The%20Art%20of%20Exploitation%20(2nd%20ed.%202008)%20-%20Erickson.pdf)
 
@@ -174,7 +200,9 @@ https://bit.ly/ctf-guide-fore
 Όπως γίνεται φανερό και από τον τίτλο, στη συγκεκριμένη κατηγορία τα challenges απαιτούν την ενασχόληση με το hardware (για παράδειγμα κάποια πλακέτας) διαφόρων αρχιτεκτονικών καθώς και του τρόπου με τον οποίο τα διάφορα components του (για παράδειγμα τα περιφερειακά που πιθανώς έχει κάποιος μικροελεγκτής) αλληλεπιδρούν μεταξύ τους.
 
 **Resources:**
+
 [microcorruption](https://microcorruption.com/map?fbclid=IwAR02Z3AZJ2_VewRk7ueRYqzm71lKaXjaYcVhSV_G32tdlx9FnLLeP_jDWc8)
+
 [Live Overflow hardware ctf (rhme2)](https://www.youtube.com/playlist?list=PLhixgUqwRTjwNaT40TqIIagv3b4_bfB7M)
 
 ## Cloud
