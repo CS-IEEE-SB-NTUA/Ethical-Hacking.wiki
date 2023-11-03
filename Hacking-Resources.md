@@ -1,5 +1,3 @@
-# CTF Categories 
-
 Βλέπε και [CTF101](https://ctf101.org/).
 
 ## General Resources
