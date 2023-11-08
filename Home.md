@@ -3,6 +3,11 @@
 # Guides
 - [Kali Linux Installation](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Kali-Linux-Installation)
 - [Linux and Python Introduction](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Linux-&-Python-Introduction)
+
+# Presentations
+- [Networks](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/networks.pdf)
+- [Nmap](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Nmap.pdf)
+
 # Other
 - [Hacking Resources](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Hacking-Resources)
 - [CTF Writeups](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/CTF-Writeups)
