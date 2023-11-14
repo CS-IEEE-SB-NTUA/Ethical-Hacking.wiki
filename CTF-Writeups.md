@@ -4,5 +4,5 @@
 
 ## CTFs:
 
-[RootMe-TryHackMe](https://alexblackeyed.vercel.app/blog/posts/rootme) --> Μία προσφορά του φίλτατου Αλέξανδρου Μαυρομμάτη!
-[NullconCTF Berlin 2023](https://github.com/CS-IEEE-SB-NTUA/NullconCTF_IEEEFTW/tree/33bab45e6eae17dfe548ed0120bf4e73a6644bb4)
+* [RootMe-TryHackMe](https://alexblackeyed.vercel.app/blog/posts/rootme) --> Μία προσφορά του φίλτατου Αλέξανδρου Μαυρομμάτη!
+* [NullconCTF Berlin 2023](https://github.com/CS-IEEE-SB-NTUA/NullconCTF_IEEEFTW/tree/33bab45e6eae17dfe548ed0120bf4e73a6644bb4)
