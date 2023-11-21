@@ -85,6 +85,12 @@
 
 [OpenSecurityTraining2](https://p.ost2.fyi/)
 
+(Some TryHackMe Rooms):
+
+[Windows x64 Assembly](https://tryhackme.com/room/win64assembly)
+
+[Windows Reversing Intro](https://tryhackme.com/room/windowsreversingintro)
+
 (Challenges):
 
 [Begin.re](https://www.begin.re/)
