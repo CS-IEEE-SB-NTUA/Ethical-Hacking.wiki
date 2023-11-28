@@ -57,7 +57,7 @@ for variable in range(from, to, step):
         do this
 
 #example
-for i in range(10):
+for i in range(5):
         print(i)
 print("Once")
 ```
@@ -67,10 +67,5 @@ print("Once")
 2
 3
 4
-5
-6
-7
-8
-9
 Once
 ```
