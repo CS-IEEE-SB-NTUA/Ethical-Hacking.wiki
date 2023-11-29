@@ -5,7 +5,7 @@
 # Guides
 - [Kali Linux Installation](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Kali-Linux-Installation)
 - [Linux and Python Introduction](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Linux-&-Python-Introduction)
-- [pwntools(python module)]()
+- [Pwntools (python module)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
 
 # Presentations
 - [Networks](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/networks.pdf)
