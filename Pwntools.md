@@ -2,7 +2,7 @@
 # pwntools
 Pwntools is a "CTF framework and exploit development library". Really just a really really useful module for pwn(duh) challs and scripting remote connections(necessary for many crypto and misc challenges)
 
-##### Opening a connection
+#### Opening a connection
 To create a "connection" object simply use the `remote()` function like so:
 `conn = remote(<host>, <port>, <other options(if any)>)`.
 This object supports many methods to "talk" to remote servers, or even local processes.
@@ -13,7 +13,7 @@ e.g.
 from pwn import *
 conn = remote("127.0.0.1", 12345, level= "debug") 
 ```
-##### Interacting
+#### Interacting
 There are many ways you can use pwntools to interact with a server. You can do so manually by doing `conn.interactive()` which will print to standard output whatever you receive and from standard input you can send data through the connection. Alternatively, you can script everything by using methods like `conn.recvline()` and `conn.sendline()` to receive and send ONE line of data(VERY useful since it automatically detects newlines)
 
 Data going back and forth through the connection will be in bytes so decoding and encoding it appropriately is necessary.
