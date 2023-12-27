@@ -13,6 +13,8 @@
 - [Active Reconnaissance - Nmap](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Nmap.pdf)
 - [Enumeration - Gobuster](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/gobuster.pdf)
 
+# CTF Categories 101
+
 # Other
 - [Hacking Resources](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Hacking-Resources)
 - [CTF Writeups](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/CTF-Writeups)
