@@ -7,7 +7,7 @@
 - [Linux and Python Introduction](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Linux-&-Python-Introduction)
 - [Pwntools (python module)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
 
-# Presentations
+# Intro to Penetration Testing
 - [Networks](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/networks.pdf)
 - [Intro to Web and HTTP](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/web_intro.pdf)
 - [Nmap](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Nmap.pdf)
