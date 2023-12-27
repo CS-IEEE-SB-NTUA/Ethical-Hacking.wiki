@@ -10,8 +10,8 @@
 # Intro to Penetration Testing
 - [Networks](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/networks.pdf)
 - [Intro to Web and HTTP](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/web_intro.pdf)
-- [Nmap](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Nmap.pdf)
-- [Gobuster](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/gobuster.pdf)
+- [Active Reconnaissance - Nmap](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Nmap.pdf)
+- [Enumeration - Gobuster](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/gobuster.pdf)
 
 # Other
 - [Hacking Resources](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Hacking-Resources)
