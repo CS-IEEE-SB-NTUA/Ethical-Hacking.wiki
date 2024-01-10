@@ -13,6 +13,7 @@
 - [Active Reconnaissance - Nmap](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Nmap.pdf)
 - [Enumeration - Gobuster](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/gobuster.pdf)
 - [Web Request/Response Tampering - Burp Suite](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Burp%20Suite.pdf)
+- [Reverse Shells and Exploitation examples](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Shells.pdf)
 
 # CTF Categories 101
 
