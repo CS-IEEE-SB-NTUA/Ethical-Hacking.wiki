@@ -18,6 +18,24 @@
 
 # CTF Categories 101
 
+## NTUA_H4CK Slides
+-[Web](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Web_NTUA_H4CK.pdf)
+-[Crypto](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Crypto_NTUA_H4CK.pdf)
+-[Forensics](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Forensics_NTUA_H4CK.pdf)
+-[Reverse_1](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Reverse_Engineering_1_NTUA_H4CK.pdf)
+-[Reverse_2](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Reverse_Engineering_2_NTUA_H4CK.pdf)
+-[Pwn](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Pwn_NTUA_H4CK.pdf)
+
+## Web
+
+## Crypto
+
+## Forensics
+
+## Reverse
+
+## Pwn
+
 # Other
 - [Hacking Resources](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Hacking-Resources)
 - [CTF Writeups](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/CTF-Writeups)
