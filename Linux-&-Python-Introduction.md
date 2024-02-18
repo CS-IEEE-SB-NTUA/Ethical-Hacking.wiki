@@ -7,7 +7,6 @@
 - [files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#files)
 - [arguments and switches](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#switches) 
 - [users](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#users)
-
 - [Sensitive Files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Sensitive-Files)
 
 ## [Commands](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands)
@@ -35,5 +34,4 @@
 - [printing](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#printing)
 - [strings](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#strings)
 - [for loop](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#for-loop)
-
 - [Pwntools](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
