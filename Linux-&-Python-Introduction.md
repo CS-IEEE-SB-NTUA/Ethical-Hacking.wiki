@@ -4,7 +4,7 @@
 - [directories](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#directories)
 - [permissions](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions)
 - [terminal operators](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#terminal-operators) 
-- [files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#files)
+- [Sensitive files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#files)
 - [arguments and switches](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#switches) 
 - [users](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#users)
 
