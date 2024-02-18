@@ -34,4 +34,3 @@
 - [printing](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#printing)
 - [strings](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#strings)
 - [for loop](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#for-loop)
-- [Pwntools](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
