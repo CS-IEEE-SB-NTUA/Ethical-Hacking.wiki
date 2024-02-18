@@ -4,9 +4,11 @@
 - [directories](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#directories)
 - [permissions](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#permissions)
 - [terminal operators](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#terminal-operators) 
-- [Sensitive files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#files)
+- [files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#files)
 - [arguments and switches](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#switches) 
 - [users](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Concepts#users)
+
+- [Sensitive Files](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Sensitive-Files)
 
 ## [Commands](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands)
 - [man](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Commands#man) -> show options of a file (manual)
@@ -33,3 +35,5 @@
 - [printing](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#printing)
 - [strings](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#strings)
 - [for loop](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Python#for-loop)
+
+- [Pwntools](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
