@@ -27,6 +27,7 @@
 - [Pwn](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Pwn_NTUA_H4CK.pdf)
 
 ## Web
+- [SQL Injection](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SQLi.pdf)
 
 ## Crypto
 
