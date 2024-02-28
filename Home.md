@@ -28,6 +28,7 @@
 
 ## Web
 - [SQL Injection](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SQLi.pdf)
+- [XSS](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/XSS.pdf)
 
 ## Crypto
 
