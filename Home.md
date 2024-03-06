@@ -30,6 +30,7 @@
 - [SQL Injection](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SQLi.pdf)
 - [XSS (Cross Site Scripting)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/XSS.pdf)
 - [LFI (Local File Inclusion)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/LFI.pdf)
+- [SSRF (Server Side Request Forgery)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SSRF.pdf)
 
 ## Crypto
 
