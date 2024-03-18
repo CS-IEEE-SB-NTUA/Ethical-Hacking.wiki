@@ -33,7 +33,7 @@
 - [SSRF (Server Side Request Forgery)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SSRF.pdf)
 
 ## Crypto
-
+- [AES](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/crypto_aes)
 ## Forensics
 
 ## Reverse
