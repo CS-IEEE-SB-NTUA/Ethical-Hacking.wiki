@@ -36,7 +36,7 @@
 - [AES](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/crypto_aes)
 
 ## Forensics
-- [Network Forensics - Wireshark](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/Forensics_Intro_Part1)
+- [Network Forensics - Wireshark](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Forensics_Intro_Part1.pdf)
 
 ## Reverse
 
