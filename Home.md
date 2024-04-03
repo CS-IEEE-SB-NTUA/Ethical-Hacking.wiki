@@ -37,6 +37,7 @@
 
 ## Forensics
 - [Network Forensics - Wireshark](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Forensics_Intro_Part1.pdf)
+- [Memory Forensics](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Forensics_Intro_Part2.pdf)
 
 ## Reverse
 
