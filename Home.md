@@ -34,6 +34,7 @@
 
 ## Crypto
 - [AES](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/crypto_aes)
+- [RSA](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/crypto_rsa)
 
 ## Forensics
 - [Network Forensics - Wireshark](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Forensics_Intro_Part1.pdf)
