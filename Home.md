@@ -41,6 +41,7 @@
 - [Memory Forensics](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Forensics_Intro_Part2.pdf)
 
 ## Reverse
+- [x86 Assembly Intro](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/reverse_x86)
 
 ## Pwn
 
