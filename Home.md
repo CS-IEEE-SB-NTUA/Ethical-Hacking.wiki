@@ -26,6 +26,9 @@
 - [Reverse_2](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Reverse_Engineering_2_NTUA_H4CK.pdf)
 - [Pwn](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Pwn_NTUA_H4CK.pdf)
 
+## ΣΦΗΜΜΥ workshop 2024
+- (https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Phishing_SFHMMY_2024.pdf)
+
 ## Web
 - [SQL Injection](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SQLi.pdf)
 - [XSS (Cross Site Scripting)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/XSS.pdf)
