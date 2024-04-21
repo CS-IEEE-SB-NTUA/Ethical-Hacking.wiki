@@ -7,6 +7,9 @@
 - [Linux and Python Introduction](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Linux-&-Python-Introduction)
 - [Pwntools (python module)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
 
+# ΣΦΗΜΜΥ workshop 2024
+- https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Phishing_SFHMMY_2024.pdf
+
 # Intro to Penetration Testing
 - [Networks](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/networks.pdf)
 - [Intro to Web and HTTP](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/web_intro.pdf)
@@ -25,9 +28,6 @@
 - [Reverse_1](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Reverse_Engineering_1_NTUA_H4CK.pdf)
 - [Reverse_2](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Reverse_Engineering_2_NTUA_H4CK.pdf)
 - [Pwn](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Pwn_NTUA_H4CK.pdf)
-
-## ΣΦΗΜΜΥ workshop 2024
-- (https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Phishing_SFHMMY_2024.pdf)
 
 ## Web
 - [SQL Injection](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/SQLi.pdf)
