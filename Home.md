@@ -8,7 +8,7 @@
 - [Pwntools (python module)](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking/wiki/Pwntools)
 
 # ΣΦΗΜΜΥ workshop 2024
-- [SFHMMY 2024]https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Phishing_SFHMMY_2024.pdf
+- [SFHMMY 2024](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Phishing_SFHMMY_2024.pdf)
 
 # Intro to Penetration Testing
 - [Networks](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/networks.pdf)
