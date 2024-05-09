@@ -45,6 +45,7 @@
 
 ## Reverse
 - [x86 Assembly Intro](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/tree/master/reverse_x86)
+- [Debugging](https://github.com/CS-IEEE-SB-NTUA/Ethical-Hacking-Presentations/blob/master/Debugging_final.pdf)
 
 ## Pwn
 
