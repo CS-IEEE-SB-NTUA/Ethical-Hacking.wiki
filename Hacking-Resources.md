@@ -10,6 +10,7 @@
 *    [PicoCTF](https://play.picoctf.org/)
 *    [VulnHub](https://www.vulnhub.com/)
 *    [samclass](https://samsclass.info/)
+*    [Pwn College](https://pwn.college/)
 
 Και επίσης υπάρχουν τα wargames που ουσιαστικά πρόκειται για machines με πίστες που ο σκοπός είναι να τις περάσεις όλες:
 
